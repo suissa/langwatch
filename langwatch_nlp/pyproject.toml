@@ -12,7 +12,7 @@ fastapi = ">=0.109.1"
 pydantic = "^2.6.4"
 numpy = "^1.26.4"
 openai = "^1.14.2"
-sentry-sdk = { extras = ["fastapi"], version = "^1.42.0" }
+sentry-sdk = { extras = ["fastapi"], version = "^1.45.1" }
 scipy = "^1.12.0"
 tenacity = "^8.2.3"
 langchain-community = "^0.0.28"
